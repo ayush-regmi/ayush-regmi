@@ -21,10 +21,10 @@ I'm interested in **software engineering, full-stack and backend development, an
 
 A transportation simulation that models passenger movement across a hypothetical multimodal transit network. It uses Java for simulation and Python for analyzing system performance, visualizing trends, and evaluating train and bus fleet configurations.
 
-**[Course Prerequisite & Academic Planning Platform](https://github.com/umbc-cmsc447-team7/course-planner-ui)** — *In Progress*  
-*React · Next.js · REST APIs*
+**[Academic Course Planner](https://github.com/ayush-regmi/academic-course-planner.git)** — [Live demo](https://academic-course-planner.vercel.app/login)  
+*React · React Flow · Dagre · RestAPIs*
 
-A collaborative software engineering project to help students understand course prerequisites and create semester-by-semester academic plans. I'm primarily responsible for frontend development, including interactive course planning interfaces, prerequisite visualization, and backend API integration.
+A web app that turns course requirements into interactive prerequisite graphs and checks them against a student's academic record. Built with a team for UMBC's Software Engineering course. I led frontend development, including the prerequisite graph, eligibility checks, role-based pages and backend API integration.
 
 ### Currently Exploring
 
