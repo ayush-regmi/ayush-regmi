@@ -21,8 +21,8 @@ I'm interested in **software engineering, full-stack and backend development, an
 
 A transportation simulation that models passenger movement across a hypothetical multimodal transit network. It uses Java for simulation and Python for analyzing system performance, visualizing trends, and evaluating train and bus fleet configurations.
 
-**[Academic Course Planner](https://github.com/ayush-regmi/academic-course-planner.git)** — [Live demo](https://academic-course-planner.vercel.app/login)  
-*React · React Flow · Dagre · RestAPIs*
+**[Academic Course Planner](https://github.com/ayush-regmi/academic-course-planner.git)** · [Live demo](https://academic-course-planner.vercel.app/demo)  
+*React · React Flow · Dagre · Rest APIs*
 
 A web app that turns course requirements into interactive prerequisite graphs and checks them against a student's academic record. Built with a team for UMBC's Software Engineering course. I led frontend development, including the prerequisite graph, eligibility checks, role-based pages and backend API integration.
 
